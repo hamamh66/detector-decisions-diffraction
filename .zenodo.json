@@ -1,0 +1,9 @@
+{
+  "title": "Detector decisions after diffraction: error budgets for approximate quantum Fourier circuits",
+  "upload_type": "software",
+  "description": "Notebook and result files for certified detector-contrast decisions after Fresnel diffraction simulated with approximate quantum Fourier circuits: exact contrast-error intervals from detector rows, a measurement-conditioned certificate using observed window probabilities, exact binomial and time-uniform sequential decision rules, a stochastic fault allowance, a benchmark on Gaussian beams, double slits and phase masks, and a two-dimensional example. Ideal state-vector simulations; NumPy, SciPy and Matplotlib only.",
+  "creators": [{"name": "Hamam, Habib", "affiliation": "Université de Moncton", "orcid": "0000-0002-5320-1012"}],
+  "license": "MIT",
+  "keywords": ["quantum Fourier transform", "Fresnel diffraction", "detector contrast", "spectral bounds", "sequential testing", "quantum resource estimation"],
+  "access_right": "open"
+}
