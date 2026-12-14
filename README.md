@@ -1,6 +1,6 @@
 # Detector decisions after diffraction
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25166634.svg)](https://doi.org/10.5281/zenodo.25166634)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25172962.svg)](https://doi.org/10.5281/zenodo.25172962)
 
 Reproducible implementation of error budgets for deciding which of two detector windows collects more light after Fresnel diffraction simulated with an approximate quantum Fourier circuit. The code computes exact contrast-error intervals from detector rows, a measurement-conditioned certificate that uses the two observed window probabilities, exact binomial and time-uniform sequential decision rules, an allowance for stochastic gate faults, and a randomized choice between omitting the smallest Fourier rotation and doubling it, coupled across the forward and inverse transforms, with a sharp wrong-sign threshold for sequential tests. All calculations are ideal state-vector simulations of the sampled periodic model.
 
@@ -37,4 +37,4 @@ All random draws use fixed seeds: 314159, 982, 7, 20261, 20262 and 4041 for sect
 MIT. See `LICENSE`.
 
 ## Citation
-Hamam, H. (2026). Detector decisions after diffraction: error budgets for approximate quantum Fourier circuits (v1.1.0). Zenodo. https://doi.org/10.5281/zenodo.25166634
+Hamam, H. (2026). Detector decisions after diffraction: error budgets for approximate quantum Fourier circuits (v1.1.0). Zenodo. https://doi.org/10.5281/zenodo.25172962
